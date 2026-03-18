@@ -1,0 +1,109 @@
+.home-page {
+  overflow-x: hidden;
+}
+
+.home-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-rows: 520px 610px 430px;
+  grid-template-areas:
+    "ice history"
+    "features road"
+    "gallery jobs";
+}
+
+.card--ice {
+  grid-area: ice;
+}
+
+.card--ice img {
+  object-position: center 50%;
+}
+
+.card--history {
+  grid-area: history;
+}
+
+.card--features {
+  grid-area: features;
+}
+
+.card--road {
+  grid-area: road;
+}
+
+.card--road img {
+  object-position: center;
+}
+
+.card--gallery {
+  grid-area: gallery;
+  display: grid;
+  grid-template-columns: 0.36fr 0.32fr 0.32fr;
+  grid-template-rows: 0.48fr 0.52fr;
+}
+
+.gallery__item {
+  overflow: hidden;
+}
+
+.gallery__item--a {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.gallery__item--b {
+  grid-column: 2 / 4;
+  grid-row: 1;
+}
+
+.gallery__item--c {
+  grid-column: 1;
+  grid-row: 2;
+}
+
+.gallery__item--d {
+  grid-column: 2;
+  grid-row: 2;
+}
+
+.gallery__item--e {
+  grid-column: 3;
+  grid-row: 2;
+}
+
+.card--jobs {
+  grid-area: jobs;
+}
+
+@media (max-width: 1040px) {
+  .home-grid {
+    grid-template-rows: 470px 560px 420px;
+  }
+}
+
+@media (max-width: 860px) {
+  .home-grid {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    grid-template-areas:
+      "ice"
+      "history"
+      "features"
+      "road"
+      "gallery"
+      "jobs";
+  }
+
+  .card--ice,
+  .card--history,
+  .card--features,
+  .card--road,
+  .card--jobs {
+    min-block-size: 300px;
+  }
+
+  .card--gallery {
+    min-block-size: 340px;
+  }
+}

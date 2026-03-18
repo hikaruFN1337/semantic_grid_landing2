@@ -1,0 +1,191 @@
+.card {
+  min-inline-size: 0;
+  overflow: hidden;
+}
+
+.card--media img,
+.gallery__item img,
+.profile__photo img {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+}
+
+.card--panel {
+  padding: 56px 50px 46px;
+  background: linear-gradient(130deg, #243348 0%, #202d40 100%);
+}
+
+.card--panel h2 {
+  margin-bottom: 24px;
+  color: #bfcbde;
+  font-size: clamp(52px, 5.3vw, 76px);
+  font-weight: 300;
+  line-height: 0.92;
+  letter-spacing: -0.02em;
+}
+
+.card--panel p {
+  color: var(--color-muted);
+  font-size: clamp(12px, 0.95vw, 14px);
+  line-height: 1.8;
+}
+
+.card--history p {
+  max-inline-size: 97%;
+}
+
+.card--features {
+  background:
+    linear-gradient(130deg, rgba(38, 50, 71, 0.95) 0%, rgba(32, 43, 61, 0.98) 100%),
+    url("../../assets/images/overlay.svg") center/cover no-repeat;
+}
+
+.card--features > p {
+  max-inline-size: 94%;
+  margin-bottom: 38px;
+}
+
+.feature-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+}
+
+.feature {
+  min-inline-size: 0;
+}
+
+.feature__icon {
+  display: block;
+  margin-bottom: 18px;
+  color: #d7c45d;
+}
+
+.feature__icon--bars {
+  position: relative;
+  inline-size: 36px;
+  block-size: 22px;
+}
+
+.feature__icon--bars::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  block-size: 3px;
+  background: currentColor;
+  box-shadow: 0 9px 0 currentColor, 0 18px 0 currentColor;
+}
+
+.feature__icon--rocket {
+  position: relative;
+  inline-size: 36px;
+  block-size: 22px;
+}
+
+.feature__icon--rocket::before {
+  content: "";
+  position: absolute;
+  inset: 2px 10px auto auto;
+  inline-size: 18px;
+  block-size: 7px;
+  background: currentColor;
+  border-radius: 999px;
+  transform: rotate(35deg);
+}
+
+.feature__icon--rocket::after {
+  content: "";
+  position: absolute;
+  inset: 13px 5px auto auto;
+  inline-size: 6px;
+  block-size: 6px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.feature h3 {
+  margin-bottom: 10px;
+  color: #e0e7f2;
+  font-size: clamp(26px, 2.35vw, 38px);
+  font-weight: 500;
+  line-height: 1.08;
+}
+
+.feature p {
+  color: var(--color-muted-soft);
+  font-size: clamp(11px, 0.9vw, 13px);
+  line-height: 1.7;
+}
+
+.feature-nav {
+  margin-top: 30px;
+  display: flex;
+  gap: 22px;
+  color: #98a6bb;
+  font-size: clamp(28px, 2.5vw, 38px);
+  line-height: 1;
+}
+
+.card--jobs {
+  padding-top: 26px;
+  background:
+    linear-gradient(130deg, rgba(41, 55, 77, 0.95) 0%, rgba(32, 45, 65, 0.98) 100%),
+    url("../../assets/images/overlay.svg") center/cover no-repeat;
+}
+
+.card--jobs h2 {
+  margin-bottom: 12px;
+}
+
+.jobs__lead {
+  max-inline-size: 95%;
+  margin-bottom: 26px;
+}
+
+.profile-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.profile {
+  min-inline-size: 0;
+}
+
+.profile__photo {
+  margin-bottom: 14px;
+  block-size: 206px;
+  background: #1d2839;
+}
+
+.profile h3 {
+  margin-bottom: 6px;
+  color: #dde4ef;
+  font-size: clamp(24px, 2.25vw, 34px);
+  font-weight: 500;
+  line-height: 1.1;
+}
+
+.profile p {
+  color: #9ba8bc;
+  font-size: clamp(16px, 1.1vw, 18px);
+  line-height: 1.3;
+}
+
+@media (max-width: 860px) {
+  .card--panel {
+    padding: 30px 20px;
+  }
+
+  .feature-list,
+  .profile-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .profile__photo {
+    block-size: 240px;
+  }
+}
